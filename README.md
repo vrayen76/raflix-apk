@@ -1,151 +1,49 @@
-# raflix-apk
-🎬 Raflix
-
-Your movies. Your way.
+<h1 align="center">Raflix</h1>
 
 <p align="center">
-  <strong>🍿 A modern, lightweight movie streaming experience built for Android.</strong>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android-black?style=for-the-badge&logo=android" alt="Android">
-  <img src="https://img.shields.io/badge/Version-14.0.0-red?style=for-the-badge" alt="Version">
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status">
-</p>---
-
-✨ What is Raflix?
-
-Raflix is a sleek Android movie app designed to make discovering and watching movies simple.
-
-No clutter.
-No unnecessary complexity.
-Just movies, beautifully presented.
-
-«🎬 Discover. Watch. Enjoy.»
-
----
-
-🌟 Highlights
-
-Feature| Description
-🎥 Movie Discovery| Browse and discover movies through a clean interface
-🔎 Smart Search| Quickly find the movie you're looking for
-🖼️ Beautiful UI| Modern, dark and cinematic design
-⚡ Lightweight| Designed to stay fast and responsive
-📱 Android Ready| Optimized for Android devices
-🎞️ Movie Details| Explore information about movies before watching
-🌙 Dark Experience| A cinema-inspired dark interface
-
----
-
-🎨 The Experience
-
-Raflix is built around one simple idea:
-
-Make the movie the focus.
-
-A dark cinematic interface keeps distractions out of the way while clean layouts, artwork, and smooth navigation make browsing feel natural.
-
-        🎬
-       RAFLIX
-
-   ───────────────
-
-   Discover Movies
-   Search
-   Explore
-   Watch
-
-   ───────────────
-
----
-
-## 📱 Screenshots
+  <strong>Stream movies, series, anime, and live television in a refined, local-first Android &amp; Android TV experience.</strong>
+</p>
 
 <p align="center">
-  <img src="https://i.postimg.cc/wxs96Qfr/Screenshot-20260830-142059.jpg" width="250">
-  <img src="https://i.postimg.cc/zDRqJF2Z/Screenshot-20260830-142104.jpg" width="250">
-  <img src="https://i.postimg.cc/pVnP2JG4/Screenshot-20260830-142110.jpg" width="250">
+  <img alt="Version" src="https://img.shields.io/badge/version-10.5.0-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Tablet%20%7C%20Android%20TV-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Refresh Rate" src="https://img.shields.io/badge/display-Up%20to%20120Hz-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Privacy" src="https://img.shields.io/badge/architecture-Local--First-D89838?style=for-the-badge&labelColor=111315">
 </p>
-📦 Installation
-
-1. Download Raflix
-
-Download the latest Raflix APK from your official distribution source.
-
-2. Install
-
-Open the APK on your Android device and follow the installation instructions.
-
-«⚠️ Android may ask you to allow installation from your browser or file manager if the APK wasn't downloaded through Google Play.»
-
-3. Launch 🎬
-
-Open Raflix and start exploring.
 
 ---
 
-🛠️ Version
+## Download
 
-Current Release: "v14.0.0"
+Grab the latest signed Android APK directly from **[GitHub Releases](https://github.com/vrayen76/raflix-apk/releases/latest)**:
 
-Raflix v14.0.0
-├── Android
-├── Movie Discovery
-├── Search
-├── Movie Details
-└── Cinematic UI
+1. Open **[Releases](https://github.com/vrayen76/raflix-apk/releases/latest)** and download **`Raflix-v10.5.0.apk`**.
+2. Allow installation from your browser or file manager when prompted by Android.
+3. Launch **Raflix**, create a local profile, restore an exported `.json` backup, or continue anonymously.
 
 ---
 
-🚀 Roadmap
+## What's New in v10.5.0
 
-Future improvements may include:
-
-- [ ] ⭐ Favorites / Watchlist
-- [ ] 🔔 Notifications
-- [ ] 🎬 Improved movie discovery
-- [ ] 📱 UI improvements
-- [ ] ⚡ Performance optimizations
-- [ ] 🌓 Additional themes
-- [ ] 🌐 More content sources
-- [ ] 🛠️ Bug fixes and stability improvements
+- **Focused 3-Option Entry Flow:** Clean startup & login sheet offering only **Create a local profile**, **Import a `backup.json`**, or **Continue anonymously** (restoring a backup signs straight into your profile).
+- **Refined My Raflix Layout:** **Viewing Insights** sits directly under Account and right above **Continue Watching**, while empty **Lists** collapse cleanly with a compact `+` action.
+- **Like & Dislike Reactions:** Equally spaced circular **Like** & **Dislike** controls alongside **My List**, **Watch Trailer**, and **Share** on every title page, saved locally and included in `.json` backups.
+- **High Refresh Rate (Up to 120Hz) & Responsive UI:** Native max display refresh rate lock on Android, GPU-friendly scrolling rows and headers, responsive gesture-driven bottom tab drag switching, unified Discover/Live TV Charcoal & Gold styling, unclipped quick-action sheets, and working Movies/Series Categories.
+- **Stronger 24-Source Engine & Live TV Diagnostics:** Pre-playback stream reachability verification to eliminate infinite stalls, hardened provider fallbacks, plus live health monitoring across all 24 VOD engines and **DaddyLive (`Awash`)**, **Abay**, **Kaveri**, and **Ganga**.
+- **Complete Localization Parity:** Full translations across **English**, **Arabic (RTL)**, **French**, **Spanish**, **Hindi**, and **Italian** with zero missing keys.
 
 ---
 
-🔐 Privacy
+## Core Capabilities
 
-Raflix is designed with a focus on a simple and straightforward user experience.
-
-Before installing any APK, make sure you're downloading it from a trusted source and review the permissions requested by the application.
-
----
-
-⚖️ Disclaimer
-
-Raflix is an independent project.
-
-Raflix does not claim ownership of movie titles, posters, artwork, trademarks, or other copyrighted material that may be displayed through the application.
-
-Users are responsible for ensuring that their use of the application complies with the laws and regulations applicable to them.
+- **Movies, Series, Anime & Live TV:** Unified discovery, dedicated Anime & Live TV tabs, multi-source adaptive playback, live sports schedules, and offline downloads (`MP4` / `HLS`).
+- **In-App Floating Mini Player & Trailer Pop-Up:** Draggable GPU-textured mini player (VOD & Live TV) and centered in-app YouTube trailer overlay.
+- **Android Mobile, Tablet & Android TV (10-Foot UI):** Native phone, split-pane tablet, and D-pad TV navigation.
+- **100% On-Device Privacy:** Zero ads, zero trackers, zero cloud dependency, plus one-tap `.json` library & settings portability and automatic startup version checks via [`version.json`](https://raw.githubusercontent.com/vrayen76/raflix-apk/main/version.json).
 
 ---
 
-❤️ Support the Project
+## Connect
 
-If you enjoy Raflix:
-
-⭐ Star the repository
-🐛 Report bugs
-💡 Suggest improvements
-📢 Share the project
-
-Every bit of support helps.
-
----
-
-<p align="center">🎬 Made for movie lovers.
-
-Raflix
-
-"Watch. Enjoy. Repeat."
-
-</p>
+- **Instagram:** [@vrayen76](https://instagram.com/vrayen76)
+- **Telegram:** [@vrayen76](https://t.me/vrayen76)

@@ -1,0 +1,6 @@
+{
+  "min_version": "10.5.0",
+  "latest_version": "10.5.0",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.5.0/Raflix-v10.5.0.apk",
+  "changelog": "Raflix v10.5.0: streamlined 3-option local login & backup import, Viewing Insights moved above Continue Watching, collapsed empty Lists header, Like & Dislike reactions, unclipped TitleSheet buttons, Movie/Series Categories fallback, 120Hz high refresh rate & smoother scroll/nav drag gestures, Zeila & stream reachability fixes with Live TV (DaddyLive/Awash & Abay) service status, full 6-language translation parity, and automated GitHub Releases."
+}
