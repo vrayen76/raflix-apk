@@ -17,6 +17,25 @@ Download **[Raflix v10.8.0 for Android](https://github.com/vrayen76/raflix-apk/r
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/home.jpg" width="150" alt="Raflix home screen with content filters, a featured title, and Continue Watching" />
+  <img src="assets/screenshots/my-raflix.jpg" width="150" alt="My Raflix with a profile, Continue Watching, Watchlist, and liked titles" />
+  <img src="assets/screenshots/title-details.jpg" width="150" alt="Movie details with artwork, synopsis, Resume, Download, and title actions" />
+  <img src="assets/screenshots/live-tv.jpg" width="150" alt="Live TV channel page with available backup streams" />
+</p>
+
+<p align="center"><em>Browse your library, explore title details, and choose a live stream.</em></p>
+
+<p align="center">
+  <img src="assets/screenshots/landscape-player.jpg" width="720" alt="Raflix landscape player with playback controls, subtitles, and video options" />
+</p>
+
+<p align="center"><em>Landscape playback with on-screen controls and subtitle options.</em></p>
+
+---
+
 ## Find something to watch
 
 Raflix brings movies, TV series, anime, and live TV together in one app. Browse and search the catalog, explore popular and recently updated picks, and open title pages for artwork and details before choosing an available way to watch.
@@ -45,7 +64,7 @@ By default, Raflix AI chat goes through Raflix's Cloudflare proxy and is forward
 
 ## v10.8.0
 
-This release adds voice dictation to Search and Raflix AI, secure personal TMDB and Groq key options, the optional movie landscape setting, smoother navigation, animated mini-player handoff, and Telegram and Instagram links in About. See the [changelog](CHANGELOG.md) for details.
+This release adds voice dictation to Search and Raflix AI, secure personal TMDB and Groq key options, the optional movie landscape setting, smoother navigation, animated mini-player handoff, and Telegram and Instagram links in About. See the [release notes](https://github.com/vrayen76/raflix-apk/releases/tag/v10.8.0) for details.
 
 ---
 
