@@ -1,6 +1,6 @@
 {
   "min_version": "10.6.0",
-  "latest_version": "10.7.1",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.7.1/Raflix-v10.7.1.apk",
-  "changelog": "Raflix v10.7.1 reconnects Raflix AI to the configured Cloudflare Worker endpoint without exposing the Groq API key in the APK. Android version and build number are incremented so v10.7.0 installs recognize this as an update. Includes all v10.7.0 features: Daily Updates, tappable poster recommendations, saved likes and dislikes, and the unified interface."
+  "latest_version": "10.8.0",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.8.0/Raflix-v10.8.0.apk",
+  "changelog": "My Raflix now returns to the top on reselection; Search keeps Raflix AI and adds voice dictation. Voice input is also available in AI chat, with microphone permission requested on use. Discover browsing and navigation are smoother, title pills are consistent, and the Home logo has a sequential rotation Easter egg. The release also adds animated mini-player handoff, black player popups, resolution-only download choices, and a default-on movie landscape setting. Personal TMDB and Groq keys are stored securely; built-in services remain the default and rejected custom Groq keys do not silently fall back. Profiles, preferences, and subtitles remain in local storage for in-place updates. About now links to Telegram and Instagram."
 }

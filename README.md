@@ -1,42 +1,55 @@
 <h1 align="center">Raflix</h1>
 
 <p align="center">
-  <strong>Movies, series, anime, and live TV in a polished Android and Android TV app.</strong>
+  <strong>Your place to discover and watch movies, series, anime, and live TV.</strong>
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-10.7.1-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Version" src="https://img.shields.io/badge/version-10.8.0-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Tablet%20%7C%20Android%20TV-D89838?style=for-the-badge&labelColor=111315">
-  <img alt="Refresh Rate" src="https://img.shields.io/badge/display-Up%20to%20120Hz-D89838?style=for-the-badge&labelColor=111315">
 </p>
 
 ---
 
-## Download
+## Get Raflix
 
-Download **[Raflix v10.7.1 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.7.1/Raflix-v10.7.1.apk)** from the [latest GitHub release](https://github.com/vrayen76/raflix-apk/releases/latest).
-
-This patch release includes a higher Android build number than v10.7.0, so it can be installed as an update over the earlier v10.7.0 build. Android may ask you to allow installation from your browser or file manager.
+Download **[Raflix v10.8.0 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.8.0/Raflix-v10.8.0.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
 
 ---
 
-## What's new in v10.7.1
+## Find something to watch
 
-- **Raflix AI is connected to its Cloudflare Worker proxy.** The Android app sends chat requests to the public proxy endpoint; the Groq API key remains server-side and is not included in the APK.
-- **A distinct patch version and Android build number** allow v10.7.0 installations to recognize this AI-configured APK as an update.
-- Includes the v10.7.0 features below: Daily Updates, AI movie and series recommendations with tappable posters, saved likes and dislikes, and the unified rounded interface.
+Raflix brings movies, TV series, anime, and live TV together in one app. Browse and search the catalog, explore popular and recently updated picks, and open title pages for artwork and details before choosing an available way to watch.
 
-## v10.7.0 features
+- **Discover across formats:** Find movies, series, anime, and live channels, with browsing and search to help narrow down your next watch.
+- **Stay current:** Daily Updates surfaces trending titles, recent releases, new episodes, and upcoming movies.
+- **Get ideas from Raflix AI:** Ask for movie or series suggestions in a chat and explore matching recommendations with poster artwork.
+- **Keep your own lists:** Save favorites, likes, dislikes, and titles to watch later in your personal library.
+- **Use profiles:** Keep separate local profiles and viewing libraries on the device.
 
-- **Daily Updates:** An in-app feed for trending titles, recent releases, new episodes, and upcoming movies.
-- **Raflix AI:** Chat-based movie and series suggestions with poster artwork that opens the matching title in the app.
-- **Likes and dislikes:** Reactions persist in their own My Raflix sections and are included in local backups.
-- **Consistent interface:** Rounded selectors and headers, smoother reduced-motion-aware transitions, and refined layouts across screens.
-- **Movies, series, anime, and live TV:** Discovery, multi-source playback, schedules, and offline downloads where supported.
-- **Multiple form factors and languages:** Android phones, tablets, Android TV, and six supported interface languages.
+## Watch your way
 
-## Privacy and AI
+Choose an available source from a title's playback options and use the built-in player for playback controls. Subtitle options are available where the selected source supports them. Save supported movies and episodes for offline viewing, then find completed downloads in your library. What can play or download depends on the title and the available source.
 
-Raflix keeps profiles, library state, and reactions on the device. Daily Updates and title artwork use online catalog services. When you use Raflix AI, your chat is sent to Raflix's Cloudflare Worker and forwarded to Groq for a response; the Groq credential stays on the server and is never placed in the APK. AI features require an internet connection.
+Raflix adapts to Android phones, tablets, and Android TV, so browsing and playback fit a range of screen sizes and input styles.
 
-The app's update checker reads [`version.json`](https://raw.githubusercontent.com/vrayen76/raflix-apk/main/version.json), which identifies the latest release and download link.
+Use voice dictation in Search and Raflix AI when you prefer speaking; microphone access is requested only when you tap the microphone. Playback settings include an optional automatic landscape mode for movies.
+
+Advanced Settings lets you add personal TMDB and Groq API keys. Raflix keeps those credentials in secure storage on your device and uses its built-in services unless you choose a personal key.
+
+## Your privacy
+
+Local profiles, preferences, and subtitle choices stay with Raflix when you install an in-place app update. Catalog browsing and artwork require online services.
+
+By default, Raflix AI chat goes through Raflix's Cloudflare proxy and is forwarded to Groq to produce a response. If you configure your own Groq API key, AI chat is sent directly to Groq under that key instead; a rejected personal key is reported rather than silently replaced. AI chat requires an internet connection.
+
+## v10.8.0
+
+This release adds voice dictation to Search and Raflix AI, secure personal TMDB and Groq key options, the optional movie landscape setting, smoother navigation, animated mini-player handoff, and Telegram and Instagram links in About. See the [changelog](CHANGELOG.md) for details.
+
+---
+
+<p align="center">
+  <a href="https://t.me/rayen76">Telegram</a> ·
+  <a href="https://www.instagram.com/vrayen76/">Instagram</a>
+</p>
