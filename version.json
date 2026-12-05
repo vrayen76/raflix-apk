@@ -1,6 +1,6 @@
 {
   "min_version": "10.6.0",
-  "latest_version": "10.7.0",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.7.0/Raflix-v10.7.0.apk",
-  "changelog": "Raflix v10.7.0 adds a TMDB-powered in-app Daily Updates page and Raflix AI recommendations through a Cloudflare Worker proxy; Groq credentials remain server-side. Liked and disliked titles now persist in their own My Raflix sections. Removes former creator/group links from unavailable-playback and app-info surfaces, aligns rounded selectors and header sizing, and adds six-language copy plus proxy setup and tests."
+  "latest_version": "10.7.1",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.7.1/Raflix-v10.7.1.apk",
+  "changelog": "Raflix v10.7.1 reconnects Raflix AI to the configured Cloudflare Worker endpoint without exposing the Groq API key in the APK. Android version and build number are incremented so v10.7.0 installs recognize this as an update. Includes all v10.7.0 features: Daily Updates, tappable poster recommendations, saved likes and dislikes, and the unified interface."
 }
