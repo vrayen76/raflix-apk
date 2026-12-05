@@ -1,6 +1,6 @@
 {
-  "min_version": "10.5.0",
-  "latest_version": "10.5.0",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.5.0/Raflix-v10.5.0.apk",
-  "changelog": "Raflix v10.5.0: streamlined 3-option local login & backup import, Viewing Insights moved above Continue Watching, collapsed empty Lists header, Like & Dislike reactions, unclipped TitleSheet buttons, Movie/Series Categories fallback, 120Hz high refresh rate & smoother scroll/nav drag gestures, Zeila & stream reachability fixes with Live TV (DaddyLive/Awash & Abay) service status, full 6-language translation parity, and automated GitHub Releases."
+  "min_version": "10.6.0",
+  "latest_version": "10.6.0",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.6.0/Raflix-v10.6.0.apk",
+  "changelog": "Raflix v10.6.0: fixes the Android TV analyzer/build regression, aligns app and APK version metadata, updates the app to Raflix-only branding, and improves release build consistency and dependency caching. Includes the v10.5 feature set: local profiles and backup import, Viewing Insights, title reactions, 120Hz UI, multi-source playback, Live TV diagnostics, and six-language localization."
 }

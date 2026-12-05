@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-10.5.0-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Version" src="https://img.shields.io/badge/version-10.6.0-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Tablet%20%7C%20Android%20TV-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Refresh Rate" src="https://img.shields.io/badge/display-Up%20to%20120Hz-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Privacy" src="https://img.shields.io/badge/architecture-Local--First-D89838?style=for-the-badge&labelColor=111315">
@@ -17,13 +17,13 @@
 
 Grab the latest signed Android APK directly from **[GitHub Releases](https://github.com/vrayen76/raflix-apk/releases/latest)**:
 
-1. Open **[Releases](https://github.com/vrayen76/raflix-apk/releases/latest)** and download **`Raflix-v10.5.0.apk`**.
+1. Open **[Releases](https://github.com/vrayen76/raflix-apk/releases/latest)** and download **`Raflix-v10.6.0.apk`**.
 2. Allow installation from your browser or file manager when prompted by Android.
 3. Launch **Raflix**, create a local profile, restore an exported `.json` backup, or continue anonymously.
 
 ---
 
-## What's New in v10.5.0
+## What's New in v10.6.0
 
 - **Focused 3-Option Entry Flow:** Clean startup & login sheet offering only **Create a local profile**, **Import a `backup.json`**, or **Continue anonymously** (restoring a backup signs straight into your profile).
 - **Refined My Raflix Layout:** **Viewing Insights** sits directly under Account and right above **Continue Watching**, while empty **Lists** collapse cleanly with a compact `+` action.
