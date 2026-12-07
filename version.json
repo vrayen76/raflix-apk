@@ -1,6 +1,6 @@
 {
   "min_version": "10.6.0",
-  "latest_version": "10.8.0",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.8.0/Raflix-v10.8.0.apk",
-  "changelog": "My Raflix now returns to the top on reselection; Search keeps Raflix AI and adds voice dictation. Voice input is also available in AI chat, with microphone permission requested on use. Discover browsing and navigation are smoother, title pills are consistent, and the Home logo has a sequential rotation Easter egg. The release also adds animated mini-player handoff, black player popups, resolution-only download choices, and a default-on movie landscape setting. Personal TMDB and Groq keys are stored securely; built-in services remain the default and rejected custom Groq keys do not silently fall back. Profiles, preferences, and subtitles remain in local storage for in-place updates. About now links to Telegram and Instagram."
+  "latest_version": "10.9.1",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.1/Raflix-v10.9.1.apk",
+  "changelog": "Raflix 10.9.1 adds up to five local profiles with secure four-digit PIN protection, frosted in-app entry, protected deletion, profile import/export, and a redesigned selector. Default Home now takes precedence at launch, profile launch behavior is configurable, and Lights Out is renamed AMOLED. Mini-player dragging is responsive with playback-preserving edge tuck/restore. Raflix AI now validates structured recommendations, honors requested counts, avoids repeats, and supports anime. Anime search, genres, expanded Home charts, provider filters, and streaming services are integrated. Future releases show their official date and remain unplayable until release. Sharing, manual update checks, and visual polish are improved."
 }

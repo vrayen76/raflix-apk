@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-10.8.0-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Version" src="https://img.shields.io/badge/version-10.9.1-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Tablet%20%7C%20Android%20TV-D89838?style=for-the-badge&labelColor=111315">
 </p>
 
@@ -13,7 +13,7 @@
 
 ## Get Raflix
 
-Download **[Raflix v10.8.0 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.8.0/Raflix-v10.8.0.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
+Download **[Raflix v10.9.1 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.9.1/Raflix-v10.9.1.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
 
 ---
 
@@ -42,9 +42,9 @@ Raflix brings movies, TV series, anime, and live TV together in one app. Browse 
 
 - **Discover across formats:** Find movies, series, anime, and live channels, with browsing and search to help narrow down your next watch.
 - **Stay current:** Daily Updates surfaces trending titles, recent releases, new episodes, and upcoming movies.
-- **Get ideas from Raflix AI:** Ask for movie or series suggestions in a chat and explore matching recommendations with poster artwork.
+- **Get ideas from Raflix AI:** Ask for diverse movie, series, or anime suggestions in a chat and explore matching recommendations with poster artwork.
 - **Keep your own lists:** Save favorites, likes, dislikes, and titles to watch later in your personal library.
-- **Use profiles:** Keep separate local profiles and viewing libraries on the device.
+- **Use profiles:** Manage up to five local identities with custom names, usernames, avatars, optional in-app four-digit PIN protection, and profile import/export.
 
 ## Watch your way
 
@@ -62,9 +62,9 @@ Local profiles, preferences, and subtitle choices stay with Raflix when you inst
 
 By default, Raflix AI chat goes through Raflix's Cloudflare proxy and is forwarded to Groq to produce a response. If you configure your own Groq API key, AI chat is sent directly to Groq under that key instead; a rejected personal key is reported rather than silently replaced. AI chat requires an internet connection.
 
-## v10.8.0
+## v10.9.1
 
-This release adds voice dictation to Search and Raflix AI, secure personal TMDB and Groq key options, the optional movie landscape setting, smoother navigation, animated mini-player handoff, and Telegram and Instagram links in About. See the [release notes](https://github.com/vrayen76/raflix-apk/releases/tag/v10.8.0) for details.
+This release adds protected local profiles, Anime search and streaming filters, broader Raflix AI recommendations, future-release playback gates, edge-tuck mini-player controls, and improved startup, update-check, and share experiences. See the [changelog](CHANGELOG.md) for details.
 
 ---
 
