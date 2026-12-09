@@ -66,7 +66,7 @@ By default, Raflix AI chat goes through Raflix's Cloudflare proxy and is forward
 
 ## v10.9.2
 
-This release adds Switch Profile, gallery profile photos, a cleaner profile selector, alternate launcher icons, a black share-sheet surface, the Crunchyroll logo, a standard Continue Watching action sheet, and release-date gating on hero cards. See the [changelog](CHANGELOG.md) for details.
+This release adds Switch Profile, gallery profile photos, a cleaner profile selector, alternate launcher icons, a black share-sheet surface, the Crunchyroll logo, a standard Continue Watching action sheet, and release-date gating on hero cards.
 
 ---
 
