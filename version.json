@@ -1,6 +1,6 @@
 {
   "min_version": "10.6.0",
-  "latest_version": "10.9.2",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.2/Raflix-v10.9.2.apk",
-  "changelog": "Raflix 10.9.2 adds Switch Profile with a one-session selector override, redesigned layouts for up to five profiles, gallery avatars stored on-device and omitted from exports, and cleaner startup-profile controls. Settings can switch among Raflix, Netflix, Prime Video, and Calculator launcher icons; Android cannot replace the installed app icon with a gallery image. The share sheet now has a pitch-black surface with frosted buttons, Crunchyroll has a logo, Continue Watching uses the standard title-sheet style with its actions retained, and future-release hero cards show the shared date notice without Play."
+  "latest_version": "10.9.3",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.3/Raflix-v10.9.3.apk",
+  "changelog": "Raflix 10.9.3 simplifies profile selection and isolates local data and downloads by profile. Custom avatar changes refresh live in My Raflix. The Home title popup now uses the matching share UI. Live TV header controls hide while scrolling down and return on any upward scroll, while channel and schedule content moves into the reclaimed space."
 }

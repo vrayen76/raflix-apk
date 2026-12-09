@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-10.9.2-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Version" src="https://img.shields.io/badge/version-10.9.3-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Tablet%20%7C%20Android%20TV-D89838?style=for-the-badge&labelColor=111315">
 </p>
 
@@ -13,7 +13,7 @@
 
 ## Get Raflix
 
-Download **[Raflix v10.9.2 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.9.2/Raflix-v10.9.2.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
+Download **[Raflix v10.9.3 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.9.3/Raflix-v10.9.3.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
 
 ---
 
@@ -64,9 +64,9 @@ Local profiles, preferences, and subtitle choices stay with Raflix when you inst
 
 By default, Raflix AI chat goes through Raflix's Cloudflare proxy and is forwarded to Groq to produce a response. If you configure your own Groq API key, AI chat is sent directly to Groq under that key instead; a rejected personal key is reported rather than silently replaced. AI chat requires an internet connection.
 
-## v10.9.2
+## v10.9.3
 
-This release adds Switch Profile, gallery profile photos, a cleaner profile selector, alternate launcher icons, a black share-sheet surface, the Crunchyroll logo, a standard Continue Watching action sheet, and release-date gating on hero cards.
+This release simplifies profile selection and isolates local data and downloads by profile. Custom avatar changes refresh live in My Raflix. The Home title popup now uses the matching share UI. Live TV header controls hide while scrolling down and return on any upward scroll, while channel and schedule content moves into the reclaimed space.
 
 ---
 
