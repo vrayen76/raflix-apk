@@ -1,6 +1,6 @@
 {
   "min_version": "10.6.0",
-  "latest_version": "10.9.1",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.1/Raflix-v10.9.1.apk",
-  "changelog": "Raflix 10.9.1 adds up to five local profiles with secure four-digit PIN protection, frosted in-app entry, protected deletion, profile import/export, and a redesigned selector. Default Home now takes precedence at launch, profile launch behavior is configurable, and Lights Out is renamed AMOLED. Mini-player dragging is responsive with playback-preserving edge tuck/restore. Raflix AI now validates structured recommendations, honors requested counts, avoids repeats, and supports anime. Anime search, genres, expanded Home charts, provider filters, and streaming services are integrated. Future releases show their official date and remain unplayable until release. Sharing, manual update checks, and visual polish are improved."
+  "latest_version": "10.9.2",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.2/Raflix-v10.9.2.apk",
+  "changelog": "Raflix 10.9.2 adds Switch Profile with a one-session selector override, redesigned layouts for up to five profiles, gallery avatars stored on-device and omitted from exports, and cleaner startup-profile controls. Settings can switch among Raflix, Netflix, Prime Video, and Calculator launcher icons; Android cannot replace the installed app icon with a gallery image. The share sheet now has a pitch-black surface with frosted buttons, Crunchyroll has a logo, Continue Watching uses the standard title-sheet style with its actions retained, and future-release hero cards show the shared date notice without Play."
 }
