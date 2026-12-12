@@ -1,6 +1,6 @@
 {
   "min_version": "10.6.0",
-  "latest_version": "10.9.3",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.3/Raflix-v10.9.3.apk",
-  "changelog": "Raflix 10.9.3 simplifies profile selection and isolates local data and downloads by profile. Custom avatar changes refresh live in My Raflix. The Home title popup now uses the matching share UI. Live TV header controls hide while scrolling down and return on any upward scroll, while channel and schedule content moves into the reclaimed space."
+  "latest_version": "10.9.4",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.4/Raflix-v10.9.4.apk",
+  "changelog": "Raflix 10.9.4 fixes pause and play controls in picture-in-picture mode and updates download/export notification branding and related feedback to Raflix."
 }
