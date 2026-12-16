@@ -1,6 +1,6 @@
 {
   "min_version": "10.6.0",
-  "latest_version": "10.9.5",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.5/Raflix-v10.9.5.apk",
-  "changelog": "Raflix 10.9.5 hardens app updates: the APK is fetched over HTTPS only and an optional published SHA-256 is checked before install. Plain HTTP is now blocked except on the device itself, settings load in parallel at startup, and a TMDB v4 read token is sent as a header instead of a URL parameter."
+  "latest_version": "10.9.7",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.7/Raflix-v10.9.7.apk",
+  "changelog": "Raflix 10.9.6 brings TV mode up to parity with mobile. Raflix 10.9.7 rebuilds the release with the normal Gradle and Jetifier settings; no app behavior changes."
 }

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-10.9.5-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Version" src="https://img.shields.io/badge/version-10.9.7-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Tablet%20%7C%20Android%20TV-D89838?style=for-the-badge&labelColor=111315">
 </p>
 
@@ -13,7 +13,7 @@
 
 ## Get Raflix
 
-Download **[Raflix v10.9.5 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.9.5/Raflix-v10.9.5.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
+Download **[Raflix v10.9.7 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.9.7/Raflix-v10.9.7.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
 
 ---
 
@@ -66,14 +66,18 @@ Raflix sends no usage analytics. The analytics service in the app is a local no-
 
 By default, Raflix AI chat goes through Raflix's Cloudflare proxy and is forwarded to Groq to produce a response. If you configure your own Groq API key, AI chat is sent directly to Groq under that key instead; a rejected personal key is reported rather than silently replaced. AI chat requires an internet connection.
 
-## v10.9.5
+## v10.9.7
 
-This release hardens the update path and the network, and makes startup faster.
+This release rebuilds the APK with Jetifier enabled and the normal Gradle project settings. It has no app behavior changes from 10.9.6.
 
-- An app update now downloads over HTTPS only, and a published SHA-256 is checked before the APK reaches the installer.
-- Plain HTTP is blocked except on the device itself, which the live TV proxy needs.
-- Settings load in parallel at startup instead of one after another.
-- A TMDB v4 read token is sent as a header, so it never appears in a URL.
+## v10.9.6
+
+This release brings TV mode up to parity with mobile and makes provider playback identity-aware.
+
+- Saved local profiles now appear when you switch to TV mode. A remote-friendly profile selector, PIN pad, edit profile screen, backup import/export and profile deletion are included.
+- TV mode gains downloads, Daily Updates, Raflix AI search, likes and dislikes, sharing, subtitle/API/theme/app-icon settings, startup profile and launch mode controls.
+- TV home, library, search and details screens have new shortcuts, focus fixes and empty-state actions.
+- Playback now validates the title and episode identity before choosing a provider, and keeps the played provider sticky per title.
 
 ---
 
