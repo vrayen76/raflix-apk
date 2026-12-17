@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-10.9.7-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Version" src="https://img.shields.io/badge/version-11.0.0-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Tablet%20%7C%20Android%20TV-D89838?style=for-the-badge&labelColor=111315">
 </p>
 
@@ -13,7 +13,7 @@
 
 ## Get Raflix
 
-Download **[Raflix v10.9.7 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v10.9.7/Raflix-v10.9.7.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
+Download **[Raflix v11.0.0 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v11.0.0/Raflix-v11.0.0.apk)** or visit the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest). Install the APK on your Android device; Android may ask you to allow installs from the browser or file manager you used to download it.
 
 ---
 
@@ -65,6 +65,18 @@ Local profiles, preferences, and subtitle choices stay with Raflix when you inst
 Raflix sends no usage analytics. The analytics service in the app is a local no-op, so no screen views, searches, or watch history leave your device.
 
 By default, Raflix AI chat goes through Raflix's Cloudflare proxy and is forwarded to Groq to produce a response. If you configure your own Groq API key, AI chat is sent directly to Groq under that key instead; a rejected personal key is reported rather than silently replaced. AI chat requires an internet connection.
+
+## v11.0.0
+
+🚀 **Raflix 11.0**: seven missions, one flagship release for phone and TV.
+
+- 🧭 Architecture & Docs: every layer mapped and documented
+- 🔒 Security & Privacy: safer backups, verified updates, no cleartext
+- 🎬 Playback & TV: smarter stream checks, auto fallback, leaner code
+- 🧊 Frosted Glass UI: one design system across phone and TV
+- 🤖 AI & Caching: one AI contract, cached TMDB, CI hardening
+- 🐞 Bug Fixes & Polish: smoother transitions, clearer AI results
+- ✅ Stabilization: full test sweep and the v11.0 release
 
 ## v10.9.7
 

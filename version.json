@@ -1,6 +1,7 @@
 {
   "min_version": "10.6.0",
-  "latest_version": "10.9.7",
-  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v10.9.7/Raflix-v10.9.7.apk",
-  "changelog": "Raflix 10.9.6 brings TV mode up to parity with mobile. Raflix 10.9.7 rebuilds the release with the normal Gradle and Jetifier settings; no app behavior changes."
+  "latest_version": "11.0.0",
+  "download_url": "https://github.com/vrayen76/raflix-apk/releases/download/v11.0.0/Raflix-v11.0.0.apk",
+  "changelog": "🚀 Raflix 11.0: seven missions, one flagship release for phone and TV.\n- 🧭 Architecture & Docs: every layer mapped and documented\n- 🔒 Security & Privacy: safer backups, verified updates, no cleartext\n- 🎬 Playback & TV: smarter stream checks, auto fallback, leaner code\n- 🧊 Frosted Glass UI: one design system across phone and TV\n- 🤖 AI & Caching: one AI contract, cached TMDB, CI hardening\n- 🐞 Bug Fixes & Polish: smoother transitions, clearer AI results\n- ✅ Stabilization: full test sweep and the v11.0 release",
+  "sha256": "701f0bebd3977056993d4ddb1ef034fc07800d7cdbcc90c382e2196949f80409"
 }
