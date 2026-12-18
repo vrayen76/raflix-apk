@@ -66,6 +66,12 @@ Raflix sends no usage analytics. The analytics service in the app is a local no-
 
 By default, Raflix AI chat goes through Raflix's Cloudflare proxy and is forwarded to Groq to produce a response. If you configure your own Groq API key, AI chat is sent directly to Groq under that key instead; a rejected personal key is reported rather than silently replaced. AI chat requires an internet connection.
 
+Read the full [Privacy Policy](PRIVACY.md).
+
+## Trakt
+
+Raflix uses Trakt but is not endorsed or certified by Trakt
+
 ## v11.0.0
 
 🚀 **Raflix 11.0**: seven missions, one flagship release for phone and TV.
