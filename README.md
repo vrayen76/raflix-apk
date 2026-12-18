@@ -9,15 +9,15 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-12.0.0-D89838?style=for-the-badge&labelColor=111315">
+  <img alt="Version" src="https://img.shields.io/badge/version-12.0.2-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Tablet%20%7C%20Android%20TV-D89838?style=for-the-badge&labelColor=111315">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-D89838?style=for-the-badge&labelColor=111315&logo=android&logoColor=white">
   <img alt="License GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-D89838?style=for-the-badge&labelColor=111315">
 </p>
 
 <p align="center">
-  <a href="https://github.com/vrayen76/raflix-apk/releases/download/v12.0.0/Raflix-v12.0.0.apk">
-    <img alt="Download the Raflix APK" src="https://img.shields.io/badge/Download%20APK-v12.0.0-D89838?style=for-the-badge&labelColor=111315&logo=android&logoColor=white" height="40">
+  <a href="https://github.com/vrayen76/raflix-apk/releases/download/v12.0.2/Raflix-v12.0.2.apk">
+    <img alt="Download the Raflix APK" src="https://img.shields.io/badge/Download%20APK-v12.0.2-D89838?style=for-the-badge&labelColor=111315&logo=android&logoColor=white" height="40">
   </a>
 </p>
 
@@ -142,7 +142,7 @@ Raflix uses Trakt but is not endorsed or certified by Trakt
 
 ## 📲 Install
 
-1. Download **[Raflix v12.0.0 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v12.0.0/Raflix-v12.0.0.apk)**, or open the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest).
+1. Download **[Raflix v12.0.2 for Android](https://github.com/vrayen76/raflix-apk/releases/download/v12.0.2/Raflix-v12.0.2.apk)**, or open the [latest release](https://github.com/vrayen76/raflix-apk/releases/latest).
 2. Open the APK on your device. Android may ask you to allow installs from the browser or file manager you used.
 3. Updates are announced inside the app, so you can install each new version over the old one and keep your data.
 
@@ -151,6 +151,19 @@ Raflix uses Trakt but is not endorsed or certified by Trakt
 ---
 
 ## 🆕 What's new
+
+## v12.0.2
+
+🩹 **Raflix 12.0.2**: quick fixes on top of 12.0.
+
+**🐞 Fixes**
+- Google Drive sign-in works: backups now go to a "Raflix Backups" folder in your Drive (Raflix can only see the files it creates there)
+- The first-launch setup now shows after you create a profile, continue as a guest or restore a backup, instead of going straight to Home
+
+Coming from 11.0? Everything new in 12.0 is listed below.
+
+<details>
+<summary><strong>Previous release</strong></summary>
 
 ## v12.0.0
 
@@ -185,21 +198,6 @@ Raflix uses Trakt but is not endorsed or certified by Trakt
 
 **🐞 Fixes**
 - Trakt, Simkl and Google Drive sign-in, new-episode alerts with the app closed, Raflix AI finds more of the titles it suggests, and many smaller fixes
-
-<details>
-<summary><strong>Previous release</strong></summary>
-
-## v11.0.0
-
-🚀 **Raflix 11.0**: seven missions, one flagship release for phone and TV.
-
-- 🧭 Architecture & Docs: every layer mapped and documented
-- 🔒 Security & Privacy: safer backups, verified updates, no cleartext
-- 🎬 Playback & TV: smarter stream checks, auto fallback, leaner code
-- 🧊 Frosted Glass UI: one design system across phone and TV
-- 🤖 AI & Caching: one AI contract, cached TMDB, CI hardening
-- 🐞 Bug Fixes & Polish: smoother transitions, clearer AI results
-- ✅ Stabilization: full test sweep and the v11.0 release
 
 </details>
 
